@@ -1,0 +1,90 @@
+{
+  "claude-plugins-official": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/claude-plugins-official"
+    },
+    "installLocation": "C:\\Users\\<you>\\.claude\\plugins\\marketplaces\\claude-plugins-official",
+    "lastUpdated": "2026-11-26T10:05:21.266Z"
+  },
+  "marketingskills": {
+    "source": {
+      "source": "github",
+      "repo": "coreyhaines31/marketingskills"
+    },
+    "installLocation": "C:\\Users\\<you>\\.claude\\plugins\\marketplaces\\marketingskills",
+    "lastUpdated": "2026-11-24T11:06:37.169Z"
+  },
+  "openai-codex": {
+    "source": {
+      "source": "github",
+      "repo": "openai/codex-plugin-cc"
+    },
+    "installLocation": "C:\\Users\\<you>\\.claude\\plugins\\marketplaces\\openai-codex",
+    "lastUpdated": "2026-11-24T11:50:40.573Z"
+  },
+  "ponytail": {
+    "source": {
+      "source": "github",
+      "repo": "DietrichGebert/ponytail"
+    },
+    "installLocation": "C:\\Users\\<you>\\.claude\\plugins\\marketplaces\\ponytail",
+    "lastUpdated": "2026-11-24T12:16:45.763Z"
+  },
+  "agricidaniel-claude-seo": {
+    "source": {
+      "source": "github",
+      "repo": "AgriciDaniel/claude-seo"
+    },
+    "installLocation": "C:\\Users\\<you>\\.claude\\plugins\\marketplaces\\agricidaniel-claude-seo",
+    "lastUpdated": "2026-11-24T12:17:19.278Z"
+  },
+  "claude-for-financial-services": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/financial-services"
+    },
+    "installLocation": "C:\\Users\\<you>\\.claude\\plugins\\marketplaces\\claude-for-financial-services",
+    "lastUpdated": "2026-11-26T10:05:24.348Z"
+  },
+  "taste-skill": {
+    "source": {
+      "source": "github",
+      "repo": "Leonxlnx/taste-skill"
+    },
+    "installLocation": "C:\\Users\\<you>\\.claude\\plugins\\marketplaces\\taste-skill",
+    "lastUpdated": "2026-11-24T12:32:05.354Z"
+  },
+  "gsap-skills": {
+    "source": {
+      "source": "github",
+      "repo": "greensock/gsap-skills"
+    },
+    "installLocation": "C:\\Users\\<you>\\.claude\\plugins\\marketplaces\\gsap-skills",
+    "lastUpdated": "2026-11-24T12:32:25.419Z"
+  },
+  "designlang": {
+    "source": {
+      "source": "github",
+      "repo": "Manavarya09/design-extract"
+    },
+    "installLocation": "C:\\Users\\<you>\\.claude\\plugins\\marketplaces\\designlang",
+    "lastUpdated": "2026-11-24T12:33:10.299Z"
+  },
+  "addy-agent-skills": {
+    "source": {
+      "source": "git",
+      "url": "https://github.com/addyosmani/agent-skills.git"
+    },
+    "installLocation": "C:\\Users\\<you>\\.claude\\plugins\\marketplaces\\addy-agent-skills",
+    "lastUpdated": "2026-11-24T12:37:49.315Z"
+  },
+  "nodestudio": {
+    "source": {
+      "source": "git",
+      "url": "https://github.com/nodestudioai/claude-dashboard.git"
+    },
+    "installLocation": "C:\\Users\\<you>\\.claude\\plugins\\marketplaces\\nodestudio",
+    "lastUpdated": "2026-11-24T12:40:38.242Z"
+  }
+}

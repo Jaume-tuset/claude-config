@@ -1,0 +1,145 @@
+{
+  "version": 2,
+  "plugins": {
+    "marketing-skills@marketingskills": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\<you>\\.claude\\plugins\\cache\\marketingskills\\marketing-skills\\2.14.28",
+        "version": "2.14.28",
+        "installedAt": "2026-11-24T11:06:51.197Z",
+        "lastUpdated": "2026-11-24T11:06:51.197Z",
+        "gitCommitSha": "8fd2fcade2fd6629026e9dfe6d133b55b36968b9"
+      }
+    ],
+    "codex@openai-codex": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\<you>\\.claude\\plugins\\cache\\openai-codex\\codex\\1.0.6",
+        "version": "1.0.6",
+        "installedAt": "2026-11-24T11:50:42.780Z",
+        "lastUpdated": "2026-11-24T11:50:42.780Z",
+        "gitCommitSha": "db52e28f4d9ded852ab3942cea316258ae4ef346"
+      }
+    ],
+    "ponytail@ponytail": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\<you>\\.claude\\plugins\\cache\\ponytail\\ponytail\\5.3.3",
+        "version": "5.3.3",
+        "installedAt": "2026-11-24T12:16:49.904Z",
+        "lastUpdated": "2026-11-24T12:16:49.904Z",
+        "gitCommitSha": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10"
+      }
+    ],
+    "claude-seo@agricidaniel-claude-seo": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\<you>\\.claude\\plugins\\cache\\agricidaniel-claude-seo\\claude-seo\\2.6.2",
+        "version": "2.6.2",
+        "installedAt": "2026-11-24T12:17:31.494Z",
+        "lastUpdated": "2026-11-24T12:17:31.494Z",
+        "gitCommitSha": "468ed5b0d9e3249394783710e54abb02837e326b"
+      }
+    ],
+    "financial-analysis@claude-for-financial-services": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\<you>\\.claude\\plugins\\cache\\claude-for-financial-services\\financial-analysis\\0.1.2",
+        "version": "0.1.2",
+        "installedAt": "2026-11-24T12:18:47.844Z",
+        "lastUpdated": "2026-11-24T12:18:47.844Z",
+        "gitCommitSha": "3e32c2287dcb637c184c01cc0ad82d6af7e9bb0f"
+      }
+    ],
+    "equity-research@claude-for-financial-services": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\<you>\\.claude\\plugins\\cache\\claude-for-financial-services\\equity-research\\0.1.2",
+        "version": "0.1.2",
+        "installedAt": "2026-11-24T12:18:52.348Z",
+        "lastUpdated": "2026-11-24T12:18:52.348Z",
+        "gitCommitSha": "3e32c2287dcb637c184c01cc0ad82d6af7e9bb0f"
+      }
+    ],
+    "market-researcher@claude-for-financial-services": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\<you>\\.claude\\plugins\\cache\\claude-for-financial-services\\market-researcher\\0.1.1",
+        "version": "0.1.1",
+        "installedAt": "2026-11-24T12:18:55.749Z",
+        "lastUpdated": "2026-11-24T12:18:55.749Z",
+        "gitCommitSha": "3e32c2287dcb637c184c01cc0ad82d6af7e9bb0f"
+      }
+    ],
+    "model-builder@claude-for-financial-services": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\<you>\\.claude\\plugins\\cache\\claude-for-financial-services\\model-builder\\0.1.0",
+        "version": "0.1.0",
+        "installedAt": "2026-11-24T12:18:58.943Z",
+        "lastUpdated": "2026-11-24T12:18:58.943Z",
+        "gitCommitSha": "3e32c2287dcb637c184c01cc0ad82d6af7e9bb0f"
+      }
+    ],
+    "earnings-reviewer@claude-for-financial-services": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\<you>\\.claude\\plugins\\cache\\claude-for-financial-services\\earnings-reviewer\\0.1.1",
+        "version": "0.1.1",
+        "installedAt": "2026-11-24T12:19:02.772Z",
+        "lastUpdated": "2026-11-24T12:19:02.772Z",
+        "gitCommitSha": "3e32c2287dcb637c184c01cc0ad82d6af7e9bb0f"
+      }
+    ],
+    "taste-skill@taste-skill": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\<you>\\.claude\\plugins\\cache\\taste-skill\\taste-skill\\2.5.1",
+        "version": "2.5.1",
+        "installedAt": "2026-11-24T12:32:12.981Z",
+        "lastUpdated": "2026-11-24T12:32:12.981Z",
+        "gitCommitSha": "6c0b5c78f5d31776e2210305abaa210cdc0030bf"
+      }
+    ],
+    "gsap-skills@gsap-skills": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\<you>\\.claude\\plugins\\cache\\gsap-skills\\gsap-skills\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-11-24T12:32:38.396Z",
+        "lastUpdated": "2026-11-24T12:32:38.396Z",
+        "gitCommitSha": "aed9cfd3277740755f6bfc1155c7aa645403b760"
+      }
+    ],
+    "designlang@designlang": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\<you>\\.claude\\plugins\\cache\\designlang\\designlang\\13.4.1",
+        "version": "13.4.1",
+        "installedAt": "2026-11-24T12:33:30.614Z",
+        "lastUpdated": "2026-11-24T12:33:30.614Z",
+        "gitCommitSha": "7d37734ef93c57daf358638322ffcb2c45118b3d"
+      }
+    ],
+    "agent-skills@addy-agent-skills": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\<you>\\.claude\\plugins\\cache\\addy-agent-skills\\agent-skills\\0.6.18",
+        "version": "0.6.18",
+        "installedAt": "2026-11-24T12:38:14.764Z",
+        "lastUpdated": "2026-11-24T12:38:14.764Z",
+        "gitCommitSha": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74"
+      }
+    ],
+    "claude-dashboard@nodestudio": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\<you>\\.claude\\plugins\\cache\\nodestudio\\claude-dashboard\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-11-24T12:40:42.213Z",
+        "lastUpdated": "2026-11-24T12:40:42.213Z",
+        "gitCommitSha": "c8d1631657fe650fdcee79532a7cadfb9fbe1bef"
+      }
+    ]
+  }
+}
